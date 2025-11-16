@@ -70,6 +70,7 @@ h1 {
   min-height: 200px;
   padding: 1.5rem;
   background-color: white;
+  border: 2px solid #7c7c7c;
   border-radius: 12px;
   margin: 0 auto 1.5rem;
 }
