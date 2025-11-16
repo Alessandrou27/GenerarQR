@@ -1,0 +1,151 @@
+.app-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+h1 {
+  color: #000000;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.input-section {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.input-section input {
+  flex: 1;
+  min-width: 250px;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #7c7c7c;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #000000;
+  transition: border-color 0.3s;
+}
+
+.input-section input::placeholder {
+  color: #999999;
+}
+
+.input-section input:focus {
+  outline: none;
+  border-color: #d3d0d0;
+}
+
+.input-section button {
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #f25353;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  outline: none;
+}
+
+.input-section button:hover {
+  background-color: #6d2626;
+}
+
+.input-section button:focus {
+  outline: none;
+}
+
+.qr-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  min-height: 200px;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 12px;
+  margin: 0 auto 1.5rem;
+}
+
+#qr-code {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.download-btn,
+.clear-btn {
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  outline: none;
+}
+
+.download-btn {
+  background-color: #f25353;
+}
+
+.download-btn:hover:not(:disabled) {
+  background-color: #6d2626;
+}
+
+.clear-btn {
+  background-color: #4a90e2;
+}
+
+.clear-btn:hover:not(:disabled) {
+  background-color: #357abd;
+}
+
+.download-btn:focus,
+.clear-btn:focus {
+  outline: none;
+}
+
+.download-btn:disabled,
+.clear-btn:disabled {
+  background-color: #666;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+@media (max-width: 768px) {
+  .qr-section {
+    width: 220px;
+    min-height: 200px;
+    padding: 1rem;
+  }
+
+  #qr-code {
+    width: 220px !important;
+    height: 220px !important;
+  }
+}
